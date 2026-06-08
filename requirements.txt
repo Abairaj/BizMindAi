@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pandas
+numpy
+scikit-learn
+plotly
+matplotlib
+openpyxl
+nltk
+python-multipart
